@@ -1,0 +1,887 @@
+/* ========================================
+   RJ.DEV - PORTFOLIO
+   ======================================== */
+
+/* Fargevariabler */
+/* Fargevariabler */
+:root {
+    --background: #7e9cc2;
+    --surface: #ffffff;
+    --primary: #0369a1;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #cbd5e1;
+}
+
+/* Grunnleggende reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Myk scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Grunnleggende sidestil */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* Hovedcontainer */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ========================================
+   HEADER OG NAVIGASJON
+   ======================================== */
+
+.header {
+    background-color: var(--background);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Navigasjonsmeny */
+.navbar {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+/* Logo */
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--primary);
+    text-decoration: none;
+}
+
+/* Navigasjonslenker */
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--text);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Hover-effekt */
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* ========================================
+   HERO-SEKSJON
+   ======================================== */
+
+.hero {
+    min-height: 50vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 5%;
+}
+
+/* Innhold i hero-seksjonen */
+.hero-content {
+    max-width: 850px;
+}
+
+/* Introduksjon */
+.hero-label {
+    color: var(--primary);
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+/* Hovedoverskrift */
+.hero h1 {
+    font-size: clamp(36px, 6vw, 72px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    color: var(--primary);
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Beskrivelse */
+.hero-text {
+    color: var(--muted);
+    font-size: 18px;
+    max-width: 700px;
+    margin-bottom: 35px;
+}
+
+/* Knapper */
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    color: var(--background);
+}
+
+.btn-secondary {
+    border: 1px solid var(--primary);
+    color: var(--primary);
+}
+
+/* Hover-effekter */
+.btn-primary:hover,
+.btn-secondary:hover {
+    transform: translateY(-3px);
+}
+
+/* ========================================
+   OM MEG
+   ======================================== */
+
+.about {
+    background-color: var(--surface);
+    padding: 60px 0;
+}
+
+/* Seksjonstittel */
+.section-label {
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.about h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+/* Dekorativ linje */
+.about h2::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 4px;
+    background-color: var(--primary);
+    border-radius: 4px;
+    margin-top: 12px;
+}
+
+/* Beskrivelse */
+.about p:not(.section-label) {
+    color: var(--muted);
+    font-size: 18px;
+    max-width: 850px;
+    margin-bottom: 15px;
+}
+
+/* ========================================
+   TEKNOLOGIER OG KOMPETANSE
+   ======================================== */
+
+.skills {
+    padding: 60px 0;
+    background-color: var(--background);
+}
+
+.skills h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* Rutenett for kompetansekort */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* Kompetansekort */
+.skill-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+/* Hover-effekt */
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Kortoverskrift */
+.skill-card h3 {
+    color: var(--primary);
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+/* Teknologiliste */
+.skill-card ul {
+    list-style: none;
+}
+
+.skill-card li {
+    color: var(--muted);
+    padding: 8px 0;
+}
+
+.skill-card li::before {
+    content: "✓";
+    color: var(--primary);
+    margin-right: 10px;
+}
+
+/* Justering av hero-seksjonen */
+.hero-content {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Bedre kontrast på blå bakgrunn */
+.hero-label,
+.hero h2,
+.hero-text,
+.skills .section-label,
+.logo {
+    color: var(--text);
+}
+
+/* Tydeligere knapper */
+.btn-primary {
+    color: #ffffff;
+}
+
+.btn-secondary {
+    color: var(--text);
+    border-color: var(--text);
+}
+
+/* ========================================
+   UTVALGTE PROSJEKTER
+   ======================================== */
+
+.projects {
+    padding: 60px 0;
+    background-color: var(--background);
+}
+
+.projects .section-label {
+    color: var(--text);
+}
+
+.projects h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* Rutenett for prosjekter */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Prosjektkort */
+.project-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Hover-effekt */
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Prosjektkategori */
+.project-category {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Prosjekttittel */
+.project-card h3 {
+    color: var(--text);
+    font-size: 21px;
+    overflow-wrap: anywhere;
+}
+
+/* Prosjektbeskrivelse */
+.project-card p {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+/* Tilpasning til nettbrett */
+@media (max-width: 1000px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Tilpasning til mobil */
+@media (max-width: 600px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   KONTAKT
+   ======================================== */
+
+.contact {
+    background-color: var(--surface);
+    padding: 70px 0;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.contact p:not(.section-label) {
+    max-width: 650px;
+    margin: 0 auto 20px;
+    color: var(--muted);
+    font-size: 17px;
+}
+
+/* Kontaktinformasjon */
+.contact-location {
+    font-weight: bold;
+}
+
+/* Kontaktknapper */
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+/* ========================================
+   BUNNTEKST
+   ======================================== */
+
+.footer {
+    background-color: #0f172a;
+    color: #ffffff;
+    padding: 35px 0;
+    text-align: center;
+}
+
+.footer-text {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Tilbake til toppen */
+.back-to-top {
+    display: inline-block;
+    color: #93c5fd;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: 0.3s ease;
+}
+
+.back-to-top:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* Teknologier i prosjektkort */
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.project-tech span {
+    background-color: #e0eaf5;
+    color: #1e3a5f;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Prosjektlenker */
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid var(--border);
+}
+
+.project-links a {
+    color: var(--primary);
+    border: 1px solid var(--primary);
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* Live demo-knapp */
+.project-links a[href*="github.io"] {
+    background-color: var(--primary);
+    color: #ffffff;
+}
+
+/* Hover-effekt */
+.project-links a:hover {
+    background-color: var(--text);
+    border-color: var(--text);
+    color: #ffffff;
+}
+
+/* Prosjektstatus */
+.project-status {
+    color: var(--muted);
+    font-size: 14px;
+    font-style: italic;
+}
+
+/* ========================================
+   UTDANNING OG KURSBEVIS
+   ======================================== */
+
+.education {
+    padding: 70px 0;
+    background-color: var(--background);
+}
+
+.education h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* Rutenett for utdanning */
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* Utdanningskort */
+.education-card {
+    background-color: var(--surface);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-5px);
+}
+
+.education-card h3 {
+    color: var(--text);
+    font-size: 22px;
+    margin: 15px 0 10px;
+}
+
+.education-card h4 {
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.education-card p {
+    color: var(--muted);
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+/* Status for pågående utdanning */
+.education-status {
+    display: inline-block;
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Status for fullført kurs */
+.education-status.completed {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+/* Informasjon om kursbevis */
+.education-card .certificate-text {
+    color: var(--primary);
+    font-weight: bold;
+    border-top: 1px solid var(--border);
+    padding-top: 15px;
+    margin-top: 15px;
+}
+
+/* Tilpasning til mobil */
+@media (max-width: 768px) {
+    .education-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   RESPONSIVT DESIGN
+   ======================================== */
+
+/* Nettbrett */
+@media (max-width: 1000px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobiltelefon */
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-links {
+        gap: 10px;
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 40px 5%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .skills-grid,
+    .projects-grid,
+    .education-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about h2,
+    .skills h2,
+    .projects h2,
+    .education h2,
+    .contact h2 {
+        font-size: 28px;
+    }
+
+    .project-card,
+    .education-card,
+    .skill-card {
+        padding: 20px;
+    }
+
+    .footer {
+        font-size: 13px;
+    }
+}
+
+/* ========================================
+   KORTSKYGGER OG HOVER-EFFEKTER
+   ======================================== */
+
+.skill-card,
+.project-card,
+.education-card {
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.18);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Effekt når musen holdes over kortet */
+.skill-card:hover,
+.project-card:hover,
+.education-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.28);
+}
+
+/* ========================================
+   MOBILMENY
+   ======================================== */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--text);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Mobil og nettbrett */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+
+/* ========================================
+   ARBEIDSERFARING
+   ======================================== */
+
+.experience {
+    background-color: var(--background);
+    padding: 70px 0;
+}
+
+.experience h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* Rutenett for arbeidserfaring */
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+/* Erfaringskort */
+.experience-card,
+.experience-description {
+    background-color: var(--surface);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.18);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.experience-card {
+    text-align: center;
+}
+
+.experience-card h3 {
+    font-size: 48px;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.experience-card h4 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.experience-description h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.experience p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+/* Hover-effekt */
+.experience-card:hover,
+.experience-description:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.28);
+}
+
+/* Tilpasning til mobil */
+@media (max-width: 600px) {
+    .experience-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experience h2 {
+        font-size: 28px;
+    }
+
+    .experience-card,
+    .experience-description {
+        padding: 20px;
+    }
+}
+
+/* ========================================
+   SPRÅKKOMPETANSE
+   ======================================== */
+
+.languages {
+    background-color: var(--background);
+    padding: 70px 0;
+}
+
+.languages h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* Rutenett for språk */
+.languages-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+}
+
+/* Språkkort */
+.language-card {
+    background-color: var(--surface);
+    padding: 30px 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.18);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Flagg */
+.language-flag {
+    display: block;
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.language-card h3 {
+    color: var(--text);
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.language-card p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Språknivå */
+.language-card p:first-of-type {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+/* Hover-effekt */
+.language-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.28);
+}
+
+/* Nettbrett */
+@media (max-width: 1000px) {
+    .languages-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobiltelefon */
+@media (max-width: 600px) {
+    .languages-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .languages h2 {
+        font-size: 28px;
+    }
+}
